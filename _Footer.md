@@ -1,0 +1,1 @@
+&copy; Copyright JoBase &middot; <hello@jobase.org>
