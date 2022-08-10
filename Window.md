@@ -1,0 +1,1 @@
+This page will contain all the window features.
