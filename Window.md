@@ -1,5 +1,5 @@
 This class represents the JoBase window.
-The guide below will explain how the window can be customised.
+The guide below will explain it can be customised.
 
 ### Instancing
 
