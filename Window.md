@@ -1,5 +1,3 @@
-# Window
-
 This class represents the JoBase window.
 The guide below will explain how the window can be customised.
 
@@ -20,7 +18,7 @@ window.size = 200, 200
 window.color = BLACK
 ```
 
-### Vector Properties
+### Vectors
 
 The window size and colour are represented by vectors.
 This means that you can change them with a small amount of code.
