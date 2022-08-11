@@ -1,5 +1,5 @@
 This class is for managing sets of numbers.
-It behaves a bit like a Python list, but it enables the user to write cleaner code.
+It behaves a bit like a Python list or tuple.
 An instance is usually returned when accessing the attribute of a JoBase object, like `window.size`.
 It is also used as the return value for colours and positions.
 
@@ -95,7 +95,7 @@ print(window.size + 2) # (642, 482)
 
 ### Writing
 
-Attributes that return a vector when read (like `window.size`) accept different values when written.
+Attributes that return a vector when read (like `window.size`) accept different values when being written to.
 You can pass a number, tuple, list or another vector when setting one of these properties.
 
 ```
