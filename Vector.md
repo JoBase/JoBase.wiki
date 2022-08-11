@@ -100,8 +100,8 @@ You can pass a number, tuple, list or another vector when setting one of these p
 
 ```
 window.size = [300, 100]
-print(window.size) # 300, 100
+print(window.size) # (300, 100)
 
 window.size = 200
-print(window.size) # 200, 200
+print(window.size) # (200, 200)
 ```
