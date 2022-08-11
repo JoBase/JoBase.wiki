@@ -74,7 +74,7 @@ When you want the program to end, you can close the window.
 window.close()
 ```
 
-You can also choose maximise or minimize the window.
+You can also choose to maximise or minimize the window.
 
 ```
 window.maximize()
