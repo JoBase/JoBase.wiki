@@ -34,9 +34,9 @@ Alternatively, you can set the attributes individually.
 window.size.x = 1920
 window.size.y = 1980
 
-window.color.red = 0.5
-window.color.green = 0.8
-window.color.blue = 1
+window.color.r = 0.5
+window.color.g = 0.8
+window.color.b = 1
 ```
 
 It is much easier, though, to use the separately named attributes.
@@ -74,7 +74,7 @@ When you want the program to end, you can close the window.
 window.close()
 ```
 
-You can also choose to maximise or minimize the window.
+You can also choose to maximise or minimise the window.
 
 ```
 window.maximize()
