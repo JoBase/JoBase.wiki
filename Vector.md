@@ -20,8 +20,8 @@ print(window.size) # (640, 480)
 ### Properties
 
 The attribute names of vectors may vary.
-Positions and sizes contain the attributes *x* and *y*.
-Colours contain the attributes *r*, *g*, *b* and *a*.
+Positions and sizes contain the attributes `x` and `y`.
+Colours contain the attributes `r`, `g`, `b` and `a`.
 
 ```
 window.size.x = 1920
