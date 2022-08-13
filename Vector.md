@@ -32,13 +32,19 @@ print(window.size) # (1920, 1080)
 
 Alternatively, a vector can be indexed.
 An error is raised when you try to access an index that is out of range.
+Item assignment is not supported yet.
 
 ```
+window.size = 200, 100
+print(window.size[0]) # 200
+```
+
+<!-- ```
 window.size[0] += 100
 window.size[1] += 100
 
 window.size[2] += 100 # Error
-```
+``` -->
 
 ### Features
 
