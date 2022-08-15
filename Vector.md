@@ -12,7 +12,7 @@ This class is private, it cannot be instanced by a JoBase user.
 The string output of a vector looks like a tuple.
 This is useful for visualising its contents.
 
-```
+```py
 window.size = 640, 480
 print(window.size) # (640, 480)
 ```
@@ -23,7 +23,7 @@ The attribute names of vectors may vary.
 Positions and sizes contain the attributes `x` and `y`.
 Colours contain the attributes `r`, `g`, `b` and `a`.
 
-```
+```py
 window.size.x = 1920
 window.size.y = 1080
 
@@ -34,12 +34,12 @@ Alternatively, a vector can be indexed.
 An error is raised when you try to access an index that is out of range.
 Item assignment is not supported yet.
 
-```
+```py
 window.size = 200, 100
 print(window.size[0]) # 200
 ```
 
-<!-- ```
+<!-- ```py
 window.size[0] += 100
 window.size[1] += 100
 
@@ -50,7 +50,7 @@ window.size[2] += 100 # Error
 
 This class is iterable, which means it can be looped over.
 
-```
+```py
 print(window.size.length) # 2
 
 for i in window.size:
@@ -71,7 +71,7 @@ This class also supports comparisons with common operators.
 You can compare two vectors or a vector and a number.
 When a number is compared, an average value is taken from the vector. 
 
-```
+```py
 rect_1 = Rectangle()
 rect_2 = Rectangle()
 
@@ -94,7 +94,7 @@ You can also use the following arithmetic operators.
 
 It doesn't do anything special, it just provides a way to write cleaner code.
 
-```
+```py
 window.size = 640, 480
 print(window.size + 2) # (642, 482)
 ```
@@ -104,7 +104,7 @@ print(window.size + 2) # (642, 482)
 Attributes that return a vector when read (like `window.size`) accept different values when being written to.
 You can pass a number, tuple, list or another vector when setting one of these properties.
 
-```
+```py
 window.size = [300, 100]
 print(window.size) # (300, 100)
 
