@@ -89,7 +89,7 @@ window.restore()
 ```
 
 You can also give the window input focus by forcing it to the top.
-This can be quite disruptive sometimes.
+Take care, this feature can be quite disruptive for the user.
 
 ```py
 window.focus()
