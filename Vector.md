@@ -72,15 +72,15 @@ You can compare two vectors or a vector and a number.
 When a number is compared, an average value is taken from the vector. 
 
 ```py
-rect_1 = Rectangle()
-rect_2 = Rectangle()
+rect1 = Rectangle()
+rect2 = Rectangle()
 
-rect_1.size = 100, 100
-rect_2.size = 200, 200
+rect1.size = 100, 100
+rect2.size = 200, 200
 
-print(rect_1.size == rect_2.size) # False
-print(rect_1.size < rect_2.size) # True
-print(rect_1.size == 100) # True
+print(rect1.size == rect2.size) # False
+print(rect1.size < rect2.size) # True
+print(rect1.size == 100) # True
 ```
 
 You can also use the following arithmetic operators.
