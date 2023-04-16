@@ -51,7 +51,7 @@ window.size[2] += 100 # Error
 This class is iterable, which means it can be looped over.
 
 ```py
-print(window.size.length) # 2
+print(len(window.size)) # 2
 
 for i in window.size:
     # runs twice
