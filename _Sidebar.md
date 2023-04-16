@@ -1,2 +1,2 @@
-# class [[Window | Window]]
+# ```class [[Window | Window]]```
 # class [[Vector | Vector]]
